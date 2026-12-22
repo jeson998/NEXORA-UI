@@ -1,0 +1,57 @@
+/* ==========================================================================
+   NEXORA-UI Tailwind CSS v4 Preset
+   Usage:
+     @import "tailwindcss";
+     @import "nexora-ui/tokens.css";
+     @import "nexora-ui/tailwind.css";
+   ========================================================================== */
+
+@theme {
+  --font-sans: var(--nx-font-sans);
+  --font-mono: var(--nx-font-mono);
+
+  /* 3-Layer Spatial Hierarchy */
+  --color-nx-chrome: var(--nx-chrome-bg);
+  --color-nx-chrome-surface: var(--nx-chrome-surface);
+  --color-nx-chrome-border: var(--nx-chrome-border);
+  --color-nx-canvas: var(--nx-canvas);
+  --color-nx-surface: var(--nx-surface);
+  --color-nx-surface-subtle: var(--nx-surface-subtle);
+  --color-nx-border: var(--nx-border);
+  --color-nx-border-strong: var(--nx-border-strong);
+
+  /* Ink */
+  --color-nx-text: var(--nx-text);
+  --color-nx-text-secondary: var(--nx-text-2);
+  --color-nx-muted: var(--nx-muted);
+
+  /* Brand Accent (Dynamic across all 5 skins) */
+  --color-nx-accent-50: var(--nx-accent-50);
+  --color-nx-accent-100: var(--nx-accent-100);
+  --color-nx-accent-200: var(--nx-accent-200);
+  --color-nx-accent-300: var(--nx-accent-300);
+  --color-nx-accent-500: var(--nx-accent-500);
+  --color-nx-accent-600: var(--nx-accent-600);
+  --color-nx-rail-border: var(--nx-rail-border);
+
+  /* Semantic Status */
+  --color-nx-success: var(--nx-success);
+  --color-nx-success-bg: var(--nx-success-bg);
+  --color-nx-warning: var(--nx-warning);
+  --color-nx-warning-bg: var(--nx-warning-bg);
+  --color-nx-danger: var(--nx-danger);
+  --color-nx-danger-bg: var(--nx-danger-bg);
+  --color-nx-info: var(--nx-info);
+  --color-nx-info-bg: var(--nx-info-bg);
+  --color-nx-neutral: var(--nx-neutral);
+  --color-nx-neutral-bg: var(--nx-neutral-bg);
+
+  /* Radii & Shadows */
+  --radius-nx-sm: var(--nx-radius-sm);
+  --radius-nx-md: var(--nx-radius-md);
+  --radius-nx-lg: var(--nx-radius-lg);
+  --radius-nx-xl: var(--nx-radius-xl);
+  --shadow-nx-sm: var(--nx-shadow-sm);
+  --shadow-nx-pop: var(--nx-shadow-pop);
+  --shadow-nx-cta: var(--nx-shadow-cta);
+}

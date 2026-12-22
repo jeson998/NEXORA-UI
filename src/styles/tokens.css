@@ -1,0 +1,271 @@
+/* ==========================================================================
+   NEXORA-UI v1.0.0 — Design Tokens (Light / Dark + 5 Brand Skins + Spacious Scale)
+   3-Layer Spatial Hierarchy: L0 Obsidian Chrome × L1 Porcelain × L2 Soft Wash Rail
+   ========================================================================== */
+
+:root,
+[data-nx-theme="light"] {
+  color-scheme: light;
+
+  /* Typography */
+  --nx-font-sans: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --nx-font-mono: 'SFMono-Regular', ui-monospace, 'JetBrains Mono', Consolas, monospace;
+
+  /* L0 Obsidian Chrome */
+  --nx-chrome-bg: #14101b;
+  --nx-chrome-surface: #201a2b;
+  --nx-chrome-border: #352c46;
+  --nx-chrome-text: #f6f4f9;
+  --nx-chrome-muted: #9f97ae;
+
+  /* L1 Porcelain Workspace */
+  --nx-canvas: #f7f6f9;
+  --nx-surface: #ffffff;
+  --nx-surface-subtle: #f8f6fb;
+  --nx-surface-2: #fbfbfc;
+  --nx-border: #e5e3e8;
+  --nx-border-strong: #d5d0dc;
+
+  /* Typography Ink */
+  --nx-text: #111113;
+  --nx-text-2: #4d4756;
+  --nx-muted: #66626b;
+
+  /* Default Brand Palette — Scheme A: Royal Plum */
+  --nx-accent-50: #faf7fd;
+  --nx-accent-100: #f1ebf8;
+  --nx-accent-200: #e5daf4;
+  --nx-accent-300: #c8bed8;
+  --nx-accent-500: #4b2483;
+  --nx-accent-600: #391866;
+  --nx-accent-grad: linear-gradient(135deg, #5a2e9a 0%, #4b2483 55%, #391866 100%);
+  --nx-accent-contrast: #ffffff;
+  --nx-focus: 0 0 0 3px rgba(75, 36, 131, 0.17);
+
+  /* L2 Soft Royal Wash Rail */
+  --nx-rail-bg: linear-gradient(180deg, #f3edf9 0%, #f9f6fc 100%);
+  --nx-rail-border: #e4dcee;
+  --nx-rail-radius: 22px;
+
+  /* Semantic Soft Pills */
+  --nx-success-bg: #e8f5ef;
+  --nx-success: #176b50;
+  --nx-warning-bg: #fff3dc;
+  --nx-warning: #8c5208;
+  --nx-danger-bg: #fff0ef;
+  --nx-danger: #a72b24;
+  --nx-info-bg: #e8f2ff;
+  --nx-info: #2263bf;
+  --nx-neutral-bg: #f0eef3;
+  --nx-neutral: #4d4756;
+
+  /* Spacious Scale Radii & Spacing */
+  --nx-radius-sm: 8px;
+  --nx-radius-md: 11px;
+  --nx-radius-lg: 16px;
+  --nx-radius-xl: 22px;
+  --nx-radius-pill: 9999px;
+
+  --nx-space-1: 4px;
+  --nx-space-2: 8px;
+  --nx-space-3: 12px;
+  --nx-space-4: 16px;
+  --nx-space-5: 20px;
+  --nx-space-6: 24px;
+  --nx-space-8: 32px;
+
+  /* Subtle Architectural Shadows */
+  --nx-shadow-sm: 0 1px 3px rgba(20, 16, 27, 0.04);
+  --nx-shadow-pop: 0 14px 36px rgba(20, 16, 27, 0.13), 0 2px 8px rgba(75, 36, 131, 0.06);
+  --nx-shadow-cta: 0 8px 22px rgba(75, 36, 131, 0.25);
+  --nx-shadow-drawer: -14px 0 46px rgba(17, 13, 27, 0.22);
+
+  /* Editorial Mobile Tokens (Pure White Seamless Canvas + OLED Dark) */
+  --nxm-bg: #ffffff;
+  --nxm-oled: #09080e;
+  --nxm-ink: #111113;
+  --nxm-ink-2: #4b4654;
+  --nxm-muted: #8b8594;
+  --nxm-hair: #f0edf5;
+  --nxm-border: #e4e0eb;
+  --nxm-studio: #f4f3f6;
+  --nxm-wash: linear-gradient(145deg, #f5f0fb 0%, #faf7fd 100%);
+  --nxm-hero: linear-gradient(145deg, #1b1427 0%, #391866 65%, #4b2483 100%);
+
+  accent-color: var(--nx-accent-500);
+}
+
+/* ==========================================================================
+   DARK STUDIO THEME ([data-nx-theme="dark"])
+   ========================================================================== */
+[data-nx-theme="dark"] {
+  color-scheme: dark;
+
+  --nx-chrome-bg: #0a080f;
+  --nx-chrome-surface: #15121e;
+  --nx-chrome-border: #2a2438;
+  --nx-chrome-text: #f6f4f9;
+  --nx-chrome-muted: #9f97ae;
+
+  --nx-canvas: #100e16;
+  --nx-surface: #181522;
+  --nx-surface-subtle: #1f1b2d;
+  --nx-surface-2: #1b1827;
+  --nx-border: #2a2438;
+  --nx-border-strong: #3b3350;
+
+  --nx-text: #f5f3fa;
+  --nx-text-2: #c5bdd6;
+  --nx-muted: #8f86a3;
+
+  --nx-accent-50: rgba(165, 127, 248, 0.12);
+  --nx-accent-100: rgba(165, 127, 248, 0.2);
+  --nx-accent-200: rgba(165, 127, 248, 0.3);
+  --nx-accent-300: rgba(180, 148, 255, 0.48);
+  --nx-accent-500: #a57ff8;
+  --nx-accent-600: #875bf0;
+  --nx-accent-grad: linear-gradient(135deg, #8352eb 0%, #5c2cc2 100%);
+  --nx-focus: 0 0 0 3px rgba(165, 127, 248, 0.26);
+
+  --nx-rail-bg: linear-gradient(180deg, #1d172c 0%, #161322 100%);
+  --nx-rail-border: #32284c;
+
+  --nx-success-bg: rgba(23, 107, 80, 0.22);
+  --nx-success: #45dca6;
+  --nx-warning-bg: rgba(140, 82, 8, 0.25);
+  --nx-warning: #f7be5c;
+  --nx-danger-bg: rgba(167, 43, 36, 0.25);
+  --nx-danger: #ff7f78;
+  --nx-info-bg: rgba(34, 99, 191, 0.24);
+  --nx-info: #78b7ff;
+  --nx-neutral-bg: #262135;
+  --nx-neutral: #c5bdd6;
+
+  --nx-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --nx-shadow-pop: 0 18px 46px rgba(0, 0, 0, 0.55);
+  --nx-shadow-cta: 0 8px 22px rgba(92, 44, 194, 0.38);
+  --nx-shadow-drawer: -14px 0 46px rgba(0, 0, 0, 0.52);
+
+  accent-color: var(--nx-accent-500);
+}
+
+/* ==========================================================================
+   MULTI-BRAND SKINS ("同格局 × 一品一格")
+   [data-nx-skin="plum" | "cobalt" | "emerald" | "amber" | "slate"]
+   ========================================================================== */
+
+/* Cobalt Skin */
+[data-nx-skin="cobalt"] {
+  --nx-accent-50: #f3f7ff;
+  --nx-accent-100: #e5efff;
+  --nx-accent-200: #cce0ff;
+  --nx-accent-300: #9bc2ff;
+  --nx-accent-500: #1d4ed8;
+  --nx-accent-600: #1e3a8a;
+  --nx-accent-grad: linear-gradient(135deg, #2563eb 0%, #1d4ed8 55%, #1e3a8a 100%);
+  --nx-focus: 0 0 0 3px rgba(29, 78, 216, 0.18);
+  --nx-rail-bg: linear-gradient(180deg, #ecf3ff 0%, #f7faff 100%);
+  --nx-rail-border: #d5e5ff;
+  --nx-shadow-cta: 0 8px 22px rgba(29, 78, 216, 0.24);
+  --nxm-wash: linear-gradient(145deg, #edf4ff 0%, #f7faff 100%);
+  --nxm-hero: linear-gradient(145deg, #0f172a 0%, #1e3a8a 65%, #1d4ed8 100%);
+}
+[data-nx-theme="dark"][data-nx-skin="cobalt"],
+[data-nx-skin="cobalt"][data-nx-theme="dark"] {
+  --nx-accent-50: rgba(96, 165, 250, 0.12);
+  --nx-accent-100: rgba(96, 165, 250, 0.2);
+  --nx-accent-200: rgba(96, 165, 250, 0.3);
+  --nx-accent-300: rgba(147, 197, 253, 0.45);
+  --nx-accent-500: #60a5fa;
+  --nx-accent-600: #3b82f6;
+  --nx-accent-grad: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  --nx-rail-bg: linear-gradient(180deg, #131c31 0%, #101626 100%);
+  --nx-rail-border: #24365c;
+}
+
+/* Emerald Skin */
+[data-nx-skin="emerald"] {
+  --nx-accent-50: #f2fbf7;
+  --nx-accent-100: #e2f6ee;
+  --nx-accent-200: #c3ebd9;
+  --nx-accent-300: #8ed5b7;
+  --nx-accent-500: #116b51;
+  --nx-accent-600: #0b4f3b;
+  --nx-accent-grad: linear-gradient(135deg, #158060 0%, #116b51 55%, #0b4f3b 100%);
+  --nx-focus: 0 0 0 3px rgba(17, 107, 81, 0.18);
+  --nx-rail-bg: linear-gradient(180deg, #eaf7f1 0%, #f5fbf8 100%);
+  --nx-rail-border: #d2ebdf;
+  --nx-shadow-cta: 0 8px 22px rgba(17, 107, 81, 0.24);
+  --nxm-wash: linear-gradient(145deg, #eaf7f1 0%, #f5fbf8 100%);
+  --nxm-hero: linear-gradient(145deg, #0b1c17 0%, #0b4f3b 65%, #116b51 100%);
+}
+[data-nx-theme="dark"][data-nx-skin="emerald"],
+[data-nx-skin="emerald"][data-nx-theme="dark"] {
+  --nx-accent-50: rgba(52, 211, 153, 0.12);
+  --nx-accent-100: rgba(52, 211, 153, 0.2);
+  --nx-accent-200: rgba(52, 211, 153, 0.3);
+  --nx-accent-300: rgba(110, 231, 183, 0.45);
+  --nx-accent-500: #34d399;
+  --nx-accent-600: #10b981;
+  --nx-accent-grad: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  --nx-rail-bg: linear-gradient(180deg, #10241e 0%, #0d1b17 100%);
+  --nx-rail-border: #1e463a;
+}
+
+/* Amber Skin */
+[data-nx-skin="amber"] {
+  --nx-accent-50: #fffaf2;
+  --nx-accent-100: #fef1dc;
+  --nx-accent-200: #fde0b4;
+  --nx-accent-300: #f3c47b;
+  --nx-accent-500: #a15207;
+  --nx-accent-600: #7c3d05;
+  --nx-accent-grad: linear-gradient(135deg, #c2650c 0%, #a15207 55%, #7c3d05 100%);
+  --nx-focus: 0 0 0 3px rgba(161, 82, 7, 0.18);
+  --nx-rail-bg: linear-gradient(180deg, #fdf3e4 0%, #fffaf2 100%);
+  --nx-rail-border: #f2dfbf;
+  --nx-shadow-cta: 0 8px 22px rgba(161, 82, 7, 0.24);
+  --nxm-wash: linear-gradient(145deg, #fdf3e4 0%, #fffaf2 100%);
+  --nxm-hero: linear-gradient(145deg, #211509 0%, #7c3d05 65%, #a15207 100%);
+}
+[data-nx-theme="dark"][data-nx-skin="amber"],
+[data-nx-skin="amber"][data-nx-theme="dark"] {
+  --nx-accent-50: rgba(251, 191, 36, 0.12);
+  --nx-accent-100: rgba(251, 191, 36, 0.2);
+  --nx-accent-200: rgba(251, 191, 36, 0.3);
+  --nx-accent-300: rgba(252, 211, 77, 0.45);
+  --nx-accent-500: #fbbf24;
+  --nx-accent-600: #f59e0b;
+  --nx-accent-grad: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  --nx-rail-bg: linear-gradient(180deg, #271e12 0%, #1c160e 100%);
+  --nx-rail-border: #4d3920;
+}
+
+/* Slate Skin */
+[data-nx-skin="slate"] {
+  --nx-accent-50: #f6f7f9;
+  --nx-accent-100: #eceef2;
+  --nx-accent-200: #d8dce5;
+  --nx-accent-300: #b2b9c7;
+  --nx-accent-500: #273043;
+  --nx-accent-600: #171d29;
+  --nx-accent-grad: linear-gradient(135deg, #37435c 0%, #273043 55%, #171d29 100%);
+  --nx-focus: 0 0 0 3px rgba(39, 48, 67, 0.18);
+  --nx-rail-bg: linear-gradient(180deg, #eef0f4 0%, #f8f9fb 100%);
+  --nx-rail-border: #dde1e9;
+  --nx-shadow-cta: 0 8px 22px rgba(23, 29, 41, 0.22);
+  --nxm-wash: linear-gradient(145deg, #eef0f4 0%, #f8f9fb 100%);
+  --nxm-hero: linear-gradient(145deg, #0f131b 0%, #1e2636 65%, #334057 100%);
+}
+[data-nx-theme="dark"][data-nx-skin="slate"],
+[data-nx-skin="slate"][data-nx-theme="dark"] {
+  --nx-accent-50: rgba(148, 163, 184, 0.12);
+  --nx-accent-100: rgba(148, 163, 184, 0.2);
+  --nx-accent-200: rgba(148, 163, 184, 0.3);
+  --nx-accent-300: rgba(203, 213, 225, 0.45);
+  --nx-accent-500: #cbd5e1;
+  --nx-accent-600: #94a3b8;
+  --nx-accent-grad: linear-gradient(135deg, #475569 0%, #334155 100%);
+  --nx-rail-bg: linear-gradient(180deg, #1b202b 0%, #141821 100%);
+  --nx-rail-border: #2e3647;
+}

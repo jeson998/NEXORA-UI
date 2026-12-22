@@ -1,0 +1,88 @@
+{
+  "name": "nexora-ui",
+  "version": "1.0.0",
+  "description": "Spacious Royal-Plum Design System & Cross-Platform UI Component Library (Web Admin + Native-Grade Editorial Mobile).",
+  "keywords": [
+    "design-system",
+    "ui-components",
+    "react",
+    "typescript",
+    "mobile-ui",
+    "admin-ui",
+    "rbac",
+    "tailwind",
+    "css-variables",
+    "nexora-ui"
+  ],
+  "homepage": "https://jeson998.github.io/NEXORA-UI/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeson998/NEXORA-UI.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeson998/NEXORA-UI/issues"
+  },
+  "license": "MIT",
+  "author": "NEXORA UI Contributors",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./web": {
+      "types": "./dist/web/index.d.ts",
+      "import": "./dist/web.js",
+      "require": "./dist/web.cjs"
+    },
+    "./mobile": {
+      "types": "./dist/mobile/index.d.ts",
+      "import": "./dist/mobile.js",
+      "require": "./dist/mobile.cjs"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./styles.css": "./dist/nexora-ui.css",
+    "./nexora-ui.css": "./dist/nexora-ui.css",
+    "./tailwind.css": "./dist/tailwind-preset.css"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite --config vite.docs.config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "vite build && tsc -p tsconfig.build.json && node scripts/copy-styles.mjs",
+    "build:docs": "vite build --config vite.docs.config.ts",
+    "preview:docs": "vite preview --config vite.docs.config.ts"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.2.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^26.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
